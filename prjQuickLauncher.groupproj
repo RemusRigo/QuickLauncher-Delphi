@@ -3,7 +3,7 @@
         <ProjectGuid>{CCA7DD5B-0ABC-4BC2-B4EF-AB22020E8CF5}</ProjectGuid>
     </PropertyGroup>
     <ItemGroup>
-        <Projects Include="QuickLauncher.dproj">
+        <Projects Include="QuickLauncher\QuickLauncher.dproj">
             <Dependencies/>
         </Projects>
     </ItemGroup>
@@ -15,13 +15,13 @@
         </BorlandProject>
     </ProjectExtensions>
     <Target Name="QuickLauncher">
-        <MSBuild Projects="QuickLauncher.dproj"/>
+        <MSBuild Projects="QuickLauncher\QuickLauncher.dproj"/>
     </Target>
     <Target Name="QuickLauncher:Clean">
-        <MSBuild Projects="QuickLauncher.dproj" Targets="Clean"/>
+        <MSBuild Projects="QuickLauncher\QuickLauncher.dproj" Targets="Clean"/>
     </Target>
     <Target Name="QuickLauncher:Make">
-        <MSBuild Projects="QuickLauncher.dproj" Targets="Make"/>
+        <MSBuild Projects="QuickLauncher\QuickLauncher.dproj" Targets="Make"/>
     </Target>
     <Target Name="Build">
         <CallTarget Targets="QuickLauncher"/>
