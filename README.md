@@ -19,6 +19,8 @@ You must install .NET Runtime 10 x64 and then just run DesktopWidgets.exe
 
 ## Statistics
 
+![status](https://img.shields.io/badge/status-on%20hold-yellow)
+<br>
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/QuickLauncher-Delphi/total)
 
 
