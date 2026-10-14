@@ -1,31 +1,42 @@
 # QuickLauncher
-
-A system tray quick system tools launcher
-
+QuickLauncher: a system tray launcher for Windows system folders (Delphi version)
 
 
-## Authors
+
+## Author
 
 * [@remusrigo](https://github.com/RemusRigo)
 * [@remusrigo](https://sourceforge.net/u/remusrigo/profile)
 
 
 
-## Installation
+## Features
 
-You must install .NET Runtime 10 x64 and then just run DesktopWidgets.exe
+* Right-click menu **Shell Folders**, grouped by category:
+  * Current User: Desktop, Documents, Downloads
+  * Public: Desktop, Documents
+  * Windows: Fonts
+* Opens each folder with its `shell:` command
+* Native Win32/Win64 app: no runtime needed
+
+
+
+## User's Guide
+
+See the [User's Guide](UsersGuide.md) for downloads, installation and usage.
 
 
 
 ## Statistics
 
-![status](https://img.shields.io/badge/status-on%20hold-yellow)
+![Pascal](https://img.shields.io/badge/Language-Pascal-blue)
+![IDE](https://img.shields.io/badge/IDE-Delphi%20RAD%20Studio-purple)
 <br>
+![status](https://img.shields.io/badge/status-on%20hold-yellow) 
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/QuickLauncher-Delphi/total)
 
 
 
 ## Roadmap
 
-2026-03-19: Project started (based on the VB.NET project)
-
+* 2026-03-19: Project started (based on the VB.NET project)
