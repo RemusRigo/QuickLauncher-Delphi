@@ -39,4 +39,7 @@ See the [User's Guide](UsersGuide.md) for downloads, installation and usage.
 
 ## Roadmap
 
-* 2026-03-19: Project started (based on the VB.NET project)
+* 2026-03-19: Project started [Delphi]
+* 2026-03-18: Project started [C#](https://github.com/RemusRigo/QuickLauncher-CSharp)
+* 2026-03-08: Project started from scratch (old project was lost) [VB.NET](https://github.com/RemusRigo/QuickLauncher-VB.NET)
+* 2012-03-26: Project started [VB.NET]
